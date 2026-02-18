@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "@reapi/mcp-openapi": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@ycs77/mcp-openapi@latest",
+        "--dir",
+        "./.reapi-mcp-openapi"
+      ]
+    }
+  }
+}

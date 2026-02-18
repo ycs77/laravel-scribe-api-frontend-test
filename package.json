@@ -10,7 +10,8 @@
     "build": "run-p type-check \"build-only {@}\" --",
     "build-only": "vite build",
     "preview": "vite preview",
-    "type-check": "vue-tsc --build"
+    "type-check": "vue-tsc --build",
+    "fetch-openapi": "sh scripts/fetch-openapi.sh"
   },
   "dependencies": {
     "@vueuse/core": "^14.0.0",

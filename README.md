@@ -6,3 +6,9 @@
 pnpm install
 pnpm dev
 ```
+
+## Fetch OpenAPI Specification
+
+```bash
+pnpm fetch-openapi
+```

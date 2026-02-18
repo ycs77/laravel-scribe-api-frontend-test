@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "mcp___reapi_mcp-openapi__get-api-catalog",
+      "mcp___reapi_mcp-openapi__search-api-operations",
+      "mcp___reapi_mcp-openapi__search-api-schemas",
+      "mcp___reapi_mcp-openapi__load-api-operation-by-operationId",
+      "mcp___reapi_mcp-openapi__load-api-operation-by-path-and-method",
+      "mcp___reapi_mcp-openapi__load-api-schema-by-schemaName"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "@reapi/mcp-openapi"
+  ]
+}
